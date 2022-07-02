@@ -1,8 +1,8 @@
 # ISUCON 設定まとめ
 ## WEB
 ● log format の変更
-`  log_format json escape=json '{"time":"$time_iso8601",'¥`
-                                 `'"host":"$remote_addr",'¥`
+`  log_format json escape=json ¥'{"time":"$time_iso8601",'¥`
+                                 ¥`'"host":"$remote_addr",'¥`
                                  `'"port":"$remote_port",'¥`
                                  `'"method":$request_method",'¥`
                                  `'"uri":"$request_uri",'¥`
