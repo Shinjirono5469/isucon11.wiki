@@ -19,9 +19,13 @@ log_format json escape=json '{"time":"$time_iso8601",'
 ```
 
 ● alp のインストール
+
   `$ wget https://github.com/tkuchiki/alp/releases/download/v1.0.9/alp_linux_amd64.tar.gz`
+
   `$ echo $PATH`
+
   `$ cp alp <path の通ったディレクトリ>`
+
   `$ sudo cat /var/log/nginx/access.log | alp json --sort=avg -r > nginx.log`
 
 ● nginx の統計情報エンドポイントの設定
