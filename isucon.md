@@ -26,7 +26,7 @@ log_format json escape=json '{"time":"$time_iso8601",'
 
 ● nginx の統計情報エンドポイントの設定
  nginx.conf または設定ファイル内
-``
+```
   server {
     listen 443 ssl http2;
     listen 80;
@@ -44,7 +44,7 @@ log_format json escape=json '{"time":"$time_iso8601",'
         deny all;
     }
    }
-``
+```
 
   $curl curl http://127.0.0.1/stub_status
 
