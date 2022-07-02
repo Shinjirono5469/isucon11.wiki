@@ -2,7 +2,7 @@
 ## WEB
 `● log format の変更`
 
-` log_format json escape=json '{"time":"$time_iso8601",'
+`` log_format json escape=json '{"time":"$time_iso8601",'
                                  '"host":"$remote_addr",'
                                  '"port":"$remote_port",'
                                  '"method":$request_method",'
@@ -14,7 +14,7 @@
                                  '"request_time":"$request_time",'
                                  '"response_time":"$upstream_response_time"}';
 
-    access_log  /var/log/nginx/access.log json;`
+    access_log  /var/log/nginx/access.log json;``
 
 ● alp のインストール
   $ wget https://github.com/tkuchiki/alp/releases/download/v1.0.9/alp_linux_amd64.tar.gz
