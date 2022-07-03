@@ -84,6 +84,11 @@ go tool pprof -http=0.0.0.0:8080 /home/isucon/webapp/go/isucondition http://127.
 `
 http://192.168.56.1:8080/ui/
 `
+5. 下記の方法でプロファイルスナップショットを指定してブラウザ表示も可能
+
+`
+go tool pprof -http=0.0.0.0:8080 /home/isucon/webapp/go/isucondition pprof.isucondition.samples.cpu.004.pb.gz
+`
 
 ## DB
 ● mariadb へのログイン
