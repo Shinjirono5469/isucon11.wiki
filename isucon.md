@@ -54,6 +54,8 @@ log_format json escape=json '{"time":"$time_iso8601",'
 
 ## AP
 ● golang pprof の設定
+参考
+https://github.com/Nagarei/isucon11-qualify-test/commit/0153056b705a7b6c265244e45840c8c3a1a134f6
 1. mainファイル内で pprof のインポートの追加
 
 `
