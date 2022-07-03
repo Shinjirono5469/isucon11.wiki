@@ -57,17 +57,24 @@ log_format json escape=json '{"time":"$time_iso8601",'
 ## AP
 ● golang pprof の設定
 1. mainファイル内で pprof のインポートの追加
-' 
+`
 _ "net/http/pprof" 
-'
+`
 
 2. エンドポイントの設定追加
-'
+`
 	go func() {
 		log.Fatal(http.ListenAndServe(":6060", nil))
 	}()
-'
-
+`
+3. プロファイルスナップショットの取得
+`
+go tool pprof -http=0.0.0.0:8080 /home/isucon/webapp/go/isucondition http://127.0.0.1:6060/debug/pprof
+`
+4. ブラウザアクセス
+`
+http://192.168.56.1:8080/ui/
+`
 ## DB
 ● mariadb へのログイン
 `$ sudo mysql`
