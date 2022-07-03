@@ -55,6 +55,18 @@ log_format json escape=json '{"time":"$time_iso8601",'
 
 
 ## AP
+● golang pprof の設定
+1. mainファイル内で pprof のインポートの追加
+' 
+_ "net/http/pprof" 
+'
+
+2. エンドポイントの設定追加
+'
+	go func() {
+		log.Fatal(http.ListenAndServe(":6060", nil))
+	}()
+'
 
 ## DB
 ● mariadb へのログイン
