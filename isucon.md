@@ -53,6 +53,9 @@ log_format json escape=json '{"time":"$time_iso8601",'
   $curl curl http://127.0.0.1/stub_status
 
 ## AP
+● Go のビルド
+`go build -o isucondition main.go`
+
 ● golang pprof の設定
 参考
 
